@@ -14,7 +14,7 @@ pub(super) fn handle(
             |mut assoc_uses, assoc_type| {
                 match name_type {
                     NameType::Name(use_name) => {
-                        // Push a list of `TraitඞData`
+                        // Push a list of `TraitඩData`
                         let trait_name = &use_name.ident;
                         let assoc_typename =
                             combine_trait_name_and_assoc_type(trait_name, assoc_type);
@@ -22,7 +22,7 @@ pub(super) fn handle(
                         assoc_uses.push(quote!(#assoc_typename));
                     },
                     NameType::Rename(use_rename) => {
-                        // Push a list of `TraitඞData as TraitRenamedඞData`
+                        // Push a list of `TraitඩData as TraitRenamedඩData`
                         let trait_name = &use_rename.ident;
                         let trait_rename = &use_rename.rename;
 
