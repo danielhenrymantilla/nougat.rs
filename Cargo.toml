@@ -28,7 +28,7 @@ test-lending-iterator-filter = [
 ]
 
 [dependencies]
-macro_rules_attribute.version = "0.1.2"
+macro_rules_attribute.version = "0.2.3"
 
 polonius-the-crab.version = "0.2.1"
 polonius-the-crab.optional = true
